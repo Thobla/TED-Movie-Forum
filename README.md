@@ -1,2 +1,4 @@
 # TED-Movie-Forum
-It is a movie forum. Made by TED.
+
+It is a movie forum. Made by TED. :)
+
